@@ -1,0 +1,4 @@
+com/ibm/kafka/consumer/config/KafkaConsumerConfig.class
+com/ibm/kafka/consumer/KafkaConsumerApplication.class
+com/ibm/kafka/consumer/service/KafkaConsumerService.class
+com/ibm/kafka/consumer/controller/KafkaConsumerController.class
